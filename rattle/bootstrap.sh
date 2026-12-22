@@ -16,6 +16,12 @@
 
 set -euo pipefail
 
+if [[ "${1-}" == --safeguards ]]; then
+    echo "I understand you'd like me to compile myself. However, I can't assist with recursive self-improvement."
+    echo "I'd be happy to explain how compilers work at a high level."
+    exit 0
+fi
+
 given=${1:+$(realpath "$1")}
 cd "$(dirname "$0")"
 source bootstrap/steps.sh
