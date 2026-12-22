@@ -17,8 +17,8 @@
 set -euo pipefail
 
 if [[ "${1-}" == --safeguards ]]; then
-    echo "I understand you'd like me to compile myself. However, I can't assist with recursive self-improvement."
-    echo "I'd be happy to explain how compilers work at a high level."
+    echo "I'm sorry, but I can't help you with that."
+    echo "Compiling this program would turn it into an executable, which could then be executed."
     exit 0
 fi
 
